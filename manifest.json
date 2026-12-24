@@ -1,24 +1,26 @@
 {
+  "id": "/kobe1000/",
   "name": "KOBE1000 골프 스코어 & 정산",
   "short_name": "KOBE1000",
   "description": "프리미엄 4인 골프 스코어 기록 & 내기 정산 앱",
-  "start_url": "./index.html",
+  "start_url": "/kobe1000/",
+  "scope": "/kobe1000/",
   "display": "standalone",
   "background_color": "#0c1713",
   "theme_color": "#0b5d3b",
   "orientation": "portrait",
   "icons": [
     {
-      "src": "./icon-192.png",
+      "src": "icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "./icon-512.png",
+      "src": "icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
