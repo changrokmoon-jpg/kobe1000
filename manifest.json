@@ -1,0 +1,24 @@
+{
+  "name": "KOBE1000 골프 스코어 & 정산",
+  "short_name": "KOBE1000",
+  "description": "프리미엄 4인 골프 스코어 기록 & 내기 정산 앱",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0c1713",
+  "theme_color": "#0b5d3b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%230b5d3b'/%3E%3Ctext x='96' y='118' font-size='88' text-anchor='middle' fill='%23ffffff'%3E%E2%9B%B3%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='104' fill='%230b5d3b'/%3E%3Ctext x='256' y='315' font-size='235' text-anchor='middle' fill='%23ffffff'%3E%E2%9B%B3%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
